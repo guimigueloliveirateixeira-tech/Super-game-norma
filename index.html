@@ -9,8 +9,11 @@
 <body>
   <main class="game-shell">
     <header>
-      <div><span class="logo">SG</span><strong>Super Game Normal</strong></div>
-      <div class="stats"><span>⭐ <b id="crystals">0</b></span><span>🎒 <b id="backpackCount">0</b>/8</span></div>
+      <div class="brand"><span class="logo">SG</span><strong>Super Game Normal</strong></div>
+      <div class="stats">
+        <span>⭐ <b id="score">0</b>/<b id="totalScore">8</b></span>
+        <span>❤️ <b id="lives">3</b></span>
+      </div>
     </header>
 
     <section class="world-bar">
@@ -22,22 +25,23 @@
         <option value="blocks">🧱 Cidade de Blocos</option>
         <option value="underwater">🌊 Mundo Submarino</option>
       </select>
-      <button id="powerButton" title="Super salto">⚡ Poder</button>
+      <button id="powerButton" type="button">⚡ Poder <b id="powerValue">100%</b></button>
     </section>
 
-    <canvas id="game" width="960" height="540" aria-label="Jogo Super Game Normal"></canvas>
-
-    <aside id="backpack" class="backpack">
-      <h2>🎒 Mochila</h2>
-      <div id="items" class="items"><em>Vazia</em></div>
-    </aside>
-
-    <div class="controls">
-      <button data-key="ArrowLeft">◀</button>
-      <button data-key="ArrowUp">▲</button>
-      <button data-key="ArrowRight">▶</button>
+    <div class="canvas-wrap">
+      <canvas id="game" width="960" height="540" aria-label="Jogo Super Game Normal"></canvas>
+      <aside class="backpack">
+        <h2>🎒 Mochila</h2>
+        <div id="items" class="items"><em>Vazia</em></div>
+      </aside>
     </div>
-    <p class="tip">Usa ← → para andar, ↑ para saltar e ⚡ para o super salto.</p>
+
+    <div class="controls" aria-label="Controles móveis">
+      <button type="button" data-key="ArrowLeft" aria-label="Mover para a esquerda">◀</button>
+      <button type="button" data-key="ArrowUp" aria-label="Saltar">▲</button>
+      <button type="button" data-key="ArrowRight" aria-label="Mover para a direita">▶</button>
+    </div>
+    <p class="tip">← / → ou A / D para andar · ↑ / W / Espaço para saltar · ⚡ para o super salto</p>
   </main>
   <script src="game.js"></script>
 </body>

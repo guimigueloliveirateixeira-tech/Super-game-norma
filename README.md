@@ -1,14 +1,15 @@
 # 🎮 Super Game Normal
 
-Um protótipo de jogo 2D para navegador, inspirado em aventuras de exploração, mundos coloridos e poderes especiais.
+Um jogo 2D completo para navegador, com cinco mundos, plataformas, tesouros, inimigos, vidas e super salto.
 
 ## Como jogar
 
-Abra `index.html` no navegador.
+Abra `index.html` no navegador ou publique a pasta no GitHub Pages.
 
 - **← / →** ou **A / D**: andar
 - **↑**, **W** ou **Espaço**: saltar
-- **Poder**: super salto
-- Colete todos os tesouros e evite os criaturas
+- **E**, **Enter** ou o botão **Poder**: super salto
+- **R** ou **Enter** depois de terminar: reiniciar
+- Colete todos os tesouros e evite os inimigos
 
-Escolha um dos cinco mundos no menu: Bosque, Vale dos Cristais, Ilha dos Tesouros, Cidade de Blocos e Mundo Submarino.
+Escolha entre: Bosque, Vale dos Cristais, Ilha dos Tesouros, Cidade de Blocos e Mundo Submarino.
